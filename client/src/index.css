@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #faf9f5;
+    color: #111815;
+  }
+
+  body {
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .sahulat-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .sahulat-card {
+    @apply rounded-2xl border border-[#064B36]/10 bg-white shadow-card transition-all duration-200;
+  }
+
+  .sahulat-input {
+    @apply w-full rounded-xl border border-[#064B36]/15 bg-white px-4 py-2.5 text-sm text-[#111815] placeholder:text-[#52605A]/70 transition focus:border-[#087A50] focus:outline-none focus:ring-2 focus:ring-[#087A50]/20;
+  }
+
+  .sahulat-label {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-[#52605A];
+  }
+}
+
+.page-enter {
+  animation: pageFadeIn 220ms ease-out forwards;
+}
+
+@keyframes pageFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

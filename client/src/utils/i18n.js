@@ -1,0 +1,91 @@
+export const TRANSLATIONS = {
+  en: {
+    dir: 'ltr',
+    tagline: 'Everything You Need. One Simple Platform.',
+    nav: {
+      home: 'Home',
+      services: 'Services',
+      howItWorks: 'How It Works',
+      becomeProvider: 'Become a Provider',
+      login: 'Login',
+      getStarted: 'Get Started',
+      myBookings: 'My Bookings',
+      wallet: 'Wallet',
+      profile: 'Profile',
+      dashboard: 'Provider Hub',
+      logout: 'Logout',
+    },
+    hero: {
+      badge: 'Verified Everyday Services Across Pakistan',
+      title: 'Life Gets Easier With Sahulat.',
+      subtitle:
+        'Book trusted everyday services, manage appointments and pay securely — all in one place.',
+      searchPlaceholder: 'Search AC repair, home cleaning, electrician...',
+      locationPlaceholder: 'Select city',
+      searchBtn: 'Search Services',
+      ctaPrimary: 'Explore Services',
+      ctaSecondary: 'Become a Provider',
+    },
+    sections: {
+      categoriesTitle: 'Popular Everyday Categories',
+      categoriesSub: 'Carefully vetted specialists ready across Lahore, Karachi & Islamabad.',
+      providersTitle: 'Featured Verified Providers',
+      providersSub: 'CNIC-verified professionals rated by Pakistani households.',
+      howTitle: 'How Sahulat Works',
+      whyTitle: 'Why Households Trust Sahulat',
+      testimonialsTitle: 'Trusted by Families Across Pakistan',
+      faqTitle: 'Frequently Asked Questions',
+    },
+  },
+  ur: {
+    dir: 'rtl',
+    tagline: 'آپ کی ہر ضرورت، ایک آسان پلیٹ فارم پر۔',
+    nav: {
+      home: 'ہوم',
+      services: 'سروسز',
+      howItWorks: 'طریقہ کار',
+      becomeProvider: 'پرووائیڈر بنیں',
+      login: 'لاگ اِن',
+      getStarted: 'شروع کریں',
+      myBookings: 'میری بکنگز',
+      wallet: 'والٹ',
+      profile: 'پروفائل',
+      dashboard: 'پرووائیڈر ڈیش بورڈ',
+      logout: 'لاگ آؤٹ',
+    },
+    hero: {
+      badge: 'پاکستان بھر میں تصدیق شدہ روزمرہ سروسز',
+      title: 'سہولت کے ساتھ زندگی آسان ہو جاتی ہے۔',
+      subtitle:
+        'قابلِ اعتماد گھریلو سروسز بک کریں، اپائنٹمنٹس منظم کریں اور محفوظ ادائیگی کریں — سب ایک جگہ۔',
+      searchPlaceholder: 'اے سی ریپیئر، صفائی، الیکٹریشن تلاش کریں...',
+      locationPlaceholder: 'شہر منتخب کریں',
+      searchBtn: 'تلاش کریں',
+      ctaPrimary: 'سروسز دیکھیں',
+      ctaSecondary: 'پرووائیڈر بنیں',
+    },
+    sections: {
+      categoriesTitle: 'مقبول سروس کیٹیگریز',
+      categoriesSub: 'لاہور، کراچی اور اسلام آباد میں تصدیق شدہ ماہرین دستیاب ہیں۔',
+      providersTitle: 'نمایاں تصدیق شدہ ماہرین',
+      providersSub: 'شناختی کارڈ سے تصدیق شدہ اور صارفین کے پسندیدہ ماہرین۔',
+      howTitle: 'سہولت کیسے کام کرتا ہے',
+      whyTitle: 'پاکستانی گھرانے سہولت پر کیوں بھروسہ کرتے ہیں',
+      testimonialsTitle: 'صارفین کی آراء',
+      faqTitle: 'اکثر پوچھے گئے سوالات',
+    },
+  },
+};
+
+export const PAKISTAN_CITIES = ['All Cities', 'Lahore', 'Karachi', 'Islamabad', 'Rawalpindi'];
+
+export const SERVICE_CATEGORIES = [
+  'Home Cleaning',
+  'Electrician',
+  'Plumbing',
+  'AC Repair',
+  'Healthcare',
+  'Beauty & Wellness',
+  'Tutoring',
+  'Home Maintenance',
+];
